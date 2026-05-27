@@ -1,0 +1,10 @@
+**/target/
+*.class
+*.log
+.idea/
+.vscode/
+.env
+*.db
+*.sqlite
+application-local.properties
+application-local.yml
